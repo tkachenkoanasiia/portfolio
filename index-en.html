@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Anastasiia Tkachenko: student, facilitator, president of Étoiles Unies and EuroPeer.">
+  <title>Anastasiia Tkachenko — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- спільний файл стилів для fr і en -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <nav class="menu">
+      <a href="#accueil" class="logo">AT</a>
+
+      <!-- пункти меню ведуть до розділів через id -->
+      <ul class="menu-liens">
+        <li><a href="#apropos">About</a></li>
+        <li><a href="#formation">Education</a></li>
+        <li><a href="#engagement">Experience</a></li>
+        <li><a href="#mobilite">Mobility</a></li>
+        <li><a href="#competences">Skills</a></li>
+        <li><a href="#projets">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-actions">
+        <!-- кнопка теми працює через js -->
+        <button id="bouton-theme" class="bouton-icone" type="button" aria-label="Change theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <!-- перемикач мови це просто посилання на іншу сторінку -->
+        <a href="index.html" class="langue" lang="fr">FR</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="accueil" class="accueil">
+      <div class="accueil-texte">
+        <img src="images/formes/etoile.svg" alt="" class="deco deco-etoile-2" aria-hidden="true">
+        <p class="sur-titre">Portfolio · 2026</p>
+        <h1>Anastasiia Tkachenko</h1>
+        <p class="statut">
+          Second-year student in MIASHS at Université Paris 1 Panthéon-Sorbonne
+          and in Psychology at V. N. Karazin Kharkiv National University
+        </p>
+        <p class="roles">President of Étoiles Unies · Facilitator · EuroPeer</p>
+        <div class="boutons">
+          <a href="#apropos" class="bouton">Discover my journey</a>
+          <a href="#contact" class="bouton bouton-contour">Contact me</a>
+          <!-- download змушує браузер скачати файл а не відкрити -->
+          <a href="documents/CV-Anastasiia-Tkachenko-EN.pdf" download class="bouton bouton-contour"><i class="fa-solid fa-download"></i> Download my CV</a>
+        </div>
+      </div>
+      <div class="accueil-photo">
+        <img src="images/photo.jpg" alt="Photo of Anastasiia Tkachenko in front of the Arc de Triomphe in Paris" class="photo">
+        <!-- декоративні форми alt порожній бо це просто прикраса -->
+        <img src="images/formes/soleil.svg" alt="" class="deco deco-soleil" aria-hidden="true">
+        <img src="images/formes/planete.svg" alt="" class="deco deco-planete" aria-hidden="true">
+        <img src="images/formes/etoile.svg" alt="" class="deco deco-etoile-1" aria-hidden="true">
+        <img src="images/formes/blob-rose.svg" alt="" class="deco deco-blob" aria-hidden="true">
+        <img src="images/formes/monstre-bleu.svg" alt="" class="deco deco-monstre" aria-hidden="true">
+      </div>
+    </section>
+
+    <section id="apropos" class="section">
+      <img src="images/formes/fleur.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>About me</h2>
+      <div class="apropos">
+        <div>
+          <p>
+            I am a Ukrainian student living in France, passionate about the humanities and social
+            sciences, non-formal education and international cooperation. I study both mathematics
+            and computer science applied to the humanities and social sciences (MIASHS) and
+            psychology: two complementary ways of understanding people and groups.
+          </p>
+          <p>
+            For several years I have been working with young people: I co-founded educational
+            initiatives, I coordinate international projects and I facilitate Erasmus+ youth
+            exchanges and training courses. Today I am the president of the association
+            Étoiles Unies and a member of the EuroPeers network.
+          </p>
+          <p>
+            My goal: to create spaces where young people can learn, express themselves and gain
+            confidence, especially around mental health, inclusion and civic participation.
+          </p>
+        </div>
+
+        <ul class="chiffres">
+          <!-- клікабельна плитка веде до проєктів і відкриває їх усі через js -->
+          <li class="tuile-cliquable">
+            <a href="#mobilite" id="lien-projets" class="bouton-tuile">
+              <strong>15+</strong>
+              <span>international projects</span>
+              <em class="indice">See the projects <i class="fa-solid fa-arrow-down"></i></em>
+            </a>
+          </li>
+          <li><strong>3+</strong><span>years of experience</span></li>
+          <li><strong>600+</strong><span>students with SparkEd</span></li>
+          <!-- плитка мов показує і ховає список через js -->
+          <li class="tuile-langues tuile-cliquable">
+            <button type="button" id="bouton-langues" class="bouton-tuile" aria-expanded="false" aria-controls="liste-langues">
+              <strong>7</strong>
+              <span>languages</span>
+              <em class="indice"><span id="texte-langues">Click to see</span> <i class="fa-solid fa-chevron-down"></i></em>
+            </button>
+            <ul id="liste-langues" class="mini-langues" hidden>
+              <li>Ukrainian <b>C2</b></li>
+              <li>English <b>C1</b></li>
+              <li>French <b>C1</b></li>
+              <li>Russian <b>C1</b></li>
+              <li>German <b>B1</b></li>
+              <li>Greek <b>A1</b></li>
+              <li>Crimean Tatar <b>A1</b></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <h3>My qualities</h3>
+      <ul class="etiquettes">
+        <li>Empathetic</li>
+        <li>Good listener</li>
+        <li>Organised</li>
+        <li>Curious</li>
+        <li>Creative</li>
+        <li>Adaptable</li>
+        <li>Communicative</li>
+        <li>Committed</li>
+      </ul>
+    </section>
+
+    <section id="formation" class="section">
+      <img src="images/formes/arc.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Education</h2>
+      <!-- хронологія навчання від новішого до старшого -->
+      <ol class="frise">
+        <li>
+          <span class="date">Since 2025</span>
+          <h3>Université Paris 1 Panthéon-Sorbonne</h3>
+          <p>Bachelor's degree in MIASHS (mathematics and computer science applied to the humanities and social sciences) · 2nd year</p>
+        </li>
+        <li>
+          <span class="date">Since 2026</span>
+          <h3>V. N. Karazin Kharkiv National University (Ukraine)</h3>
+          <p>Bachelor's degree in Psychology · 1st year</p>
+        </li>
+        <li>
+          <span class="date">2022 – 2025</span>
+          <h3>Lycée polyvalent Gustave Monod</h3>
+          <p>French Baccalauréat (general), with honours</p>
+        </li>
+        <li>
+          <span class="date">2013 – 2024</span>
+          <h3>“Elint” Collegium, Zaporizhzhia (Ukraine)</h3>
+          <p>Secondary school diploma · gold medal</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="engagement" class="section">
+      <img src="images/formes/etoile-pointue.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Volunteering and experience</h2>
+
+      <div class="grille">
+        <article class="carte carte-vedette">
+          <span class="date">Since August 2026 · France</span>
+          <h3>Founder and President — Youth Initiatives Association “Étoiles Unies”</h3>
+          <ul>
+            <li>Founded and lead an association that supports youth initiatives and develops international cooperation.</li>
+            <li>Design of educational and social projects to involve young people.</li>
+            <li>Coordination of the team, internal organisation and partnerships.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Since 2026 · Ukraine</span>
+          <h3>International Project Coordinator — NGO SLAY (Supporting Learning of Ambitious Youth)</h3>
+          <ul>
+            <li>Writing grant applications, selecting participants, liaising with partners.</li>
+            <li>Coordinating workshops, training courses and events, online and in person.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Since May 2024</span>
+          <h3>International Project Coordinator — NGO Stella</h3>
+          <ul>
+            <li>Coordination of about 12 projects: participant selection, mobility preparation, liaison with partners from several countries.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Ongoing</span>
+          <h3>Private tutor — Mathematics and French as a Foreign Language (FLE)</h3>
+          <ul>
+            <li>Private mathematics lessons for primary and middle school pupils.</li>
+            <li>Lessons of French as a foreign language (FLE).</li>
+            <li>Creating worksheets and educational games adapted to each pupil.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Since 2024</span>
+          <h3>Facilitator and mentor</h3>
+          <ul>
+            <li>Facilitating training courses, youth exchanges and workshops with non-formal education methods, in France, Ukraine and elsewhere.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Since July 2025 · Toulouse</span>
+          <h3>Secretary — UnityEcho</h3>
+          <ul>
+            <li>Support with internal management, social media communication, website updates.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">2023 – 2025</span>
+          <h3>Co-founder and Co-president — SparkEd</h3>
+          <ul>
+            <li>International online educational project (600+ students): courses, language clubs, mentoring.</li>
+            <li>Running English and French conversation clubs.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">2022 – 2024</span>
+          <h3>Co-founder and President — Ukraine Beyond Borders</h3>
+          <ul>
+            <li>Youth initiative (30+ members) promoting Ukrainian culture.</li>
+            <li>Team coordination, media projects, Erasmus+ applications, events.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Since 2020</span>
+          <h3>Content creator — YouTube channel</h3>
+          <ul>
+            <li>100+ videos, 6,000 subscribers, 1.5 million views; small team of 2 people.</li>
+          </ul>
+        </article>
+
+        <article class="carte">
+          <span class="date">Ukraine</span>
+          <h3>Volunteering</h3>
+          <ul>
+            <li>3 environmental campaigns (10,000 participants), 500+ kg of humanitarian aid collected, $3,000 raised for charity.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="europeers" class="section europeers">
+      <img src="images/formes/etoile.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>EuroPeers</h2>
+      <p class="europeers-titre">EuroPeers France — 2025-2026 and 2026-2027 cohorts</p>
+      <p>
+        Selected to join the EuroPeers network, then chosen again for a second cohort. As an
+        EuroPeer, I share my experience of European mobility and promote Erasmus+ and European
+        Solidarity Corps opportunities among young people.
+      </p>
+      <ul class="liste-icones">
+        <li><i class="fa-solid fa-microphone"></i> Facilitating several youth forums and workshops</li>
+        <li><i class="fa-solid fa-flag"></i> Representing the French National Agency Erasmus+ Youth &amp; Sport and the Service Civique at public events</li>
+        <li><i class="fa-solid fa-plane"></i> EuroPeers annual meeting in Bucharest (Romania), February 2026</li>
+      </ul>
+    </section>
+
+    <section id="mobilite" class="section">
+      <img src="images/formes/trefle.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>International mobility</h2>
+      <p class="sous-titre">Erasmus+, FGYO (OFAJ) and other programmes · 15 projects · 9 countries · 2024 – 2026</p>
+
+      <!-- картки з класом en-plus сховані поки не натиснути кнопку -->
+      <div class="grille grille-mobilite">
+        <article class="carte">
+          <span class="badge badge-facil">Facilitator</span>
+          <span class="date">November 2026 · Hagen, Germany</span>
+          <h3>“Different Stories, Shared Futures”</h3>
+          <p>Facilitation of an international youth meeting.</p>
+        </article>
+        <article class="carte">
+          <span class="badge badge-violet">Youth participation</span>
+          <span class="date">August 2026 · Bulgaria</span>
+          <h3>“Democracy Camp”</h3>
+          <p>Democracy and civic engagement.</p>
+        </article>
+        <article class="carte">
+          <span class="badge badge-orange">FGYO exchange</span>
+          <span class="date">1-9 August 2026 · Paris, France</span>
+          <h3>“iA-rt — Art, Artificial Intelligence &amp; Intercultural Dialogue”</h3>
+          <p>Young people from France, Germany and Armenia exploring art, AI and intercultural dialogue.</p>
+          <a href="images/certificat-iart.png" target="_blank" class="lien">See the certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </article>
+        <article class="carte">
+          <span class="badge badge-facil">Author · Coordinator · Facilitator</span>
+          <span class="date">July 2026 · Antwerp, Belgium</span>
+          <h3>“RiseUp” youth exchange</h3>
+          <p>A project I wrote and coordinate: 5 countries, Erasmus+ funding of over €40,000.</p>
+          <a href="#projets" class="lien">See the project</a>
+        </article>
+
+        <article class="carte en-plus">
+          <span class="badge badge-vert">Training course</span>
+          <span class="date">May 2026 · France</span>
+          <h3>Leadership and facilitation</h3>
+          <p>Training in facilitation techniques and leadership.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">August 2025 · Germany</span>
+          <h3>“Stay Strong”</h3>
+          <p>Sport, healthy lifestyle, mental health.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">July 2025 · Slovenia</span>
+          <h3>“YOUth Shaping Democratic Future”</h3>
+          <p>Democracy, human rights, participation.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-facil">Facilitator</span>
+          <span class="date">June 2025 · France</span>
+          <h3>Workcamp Vir'Volt</h3>
+          <p>Organising a local festival (400+ participants), supervising volunteers.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">May 2025 · Cyprus</span>
+          <h3>“Theatre of Legends”</h3>
+          <p>Theatre and mythology.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-vert">Training course</span>
+          <span class="date">April 2025 · Turkey</span>
+          <h3>“The Future of Europe in the Eyes of Us”</h3>
+          <p>European values, civic participation.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-vert">Training course</span>
+          <span class="date">April 2025 · France</span>
+          <h3>Leadership and facilitation</h3>
+          <p>Facilitation techniques, leadership, group dynamics.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">February 2025 · Hungary</span>
+          <h3>“Algorithm of Social Entrepreneurship”</h3>
+          <p>Social entrepreneurship and digital skills.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">November 2024 · Turkey</span>
+          <h3>“Small Wallstreet”</h3>
+          <p>Financial literacy, budgeting.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">June 2024 · Germany</span>
+          <h3>“Metropolis”</h3>
+          <p>Theatre, performance, self-expression.</p>
+        </article>
+        <article class="carte en-plus">
+          <span class="badge badge-bleu">Youth exchange</span>
+          <span class="date">April 2024 · Netherlands</span>
+          <h3>“Art of Wellbeing”</h3>
+          <p>Mental health, inclusion, emotional well-being.</p>
+        </article>
+      </div>
+
+      <div class="centre">
+        <button id="bouton-mobilite" class="bouton" type="button"
+                data-texte-afficher="See all 15 projects"
+                data-texte-masquer="Show less">See all 15 projects</button>
+      </div>
+    </section>
+
+    <section id="prix" class="section">
+      <img src="images/formes/soleil.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Awards and distinctions</h2>
+      <ul class="liste-icones">
+        <li><i class="fa-solid fa-award"></i> <strong>University French Olympiad 2026</strong> — 1st place among students of non-language faculties, V. N. Karazin Kharkiv National University (October 2026) · <a href="documents/diplome-olympiade-francais-2026.pdf" target="_blank" class="lien-texte">see the diploma</a></li>
+        <li><i class="fa-solid fa-trophy"></i> <strong>Global Youth Entrepreneurship Challenge 2024</strong> — finalist and team captain (world top 40, best team from Ukraine)</li>
+        <li><i class="fa-solid fa-laptop-code"></i> <strong>Microsoft Imagine Cup Junior 2024</strong> — team captain</li>
+        <li><i class="fa-solid fa-rocket"></i> <strong>NASA Space Apps Challenge 2025</strong> — team captain</li>
+        <li><i class="fa-solid fa-medal"></i> <strong>Regional Olympiads (Ukraine)</strong> — 1st place in French (2024, 2025); 2nd place in mathematics and geography (2025); 3rd place in Ukrainian (2024)</li>
+      </ul>
+    </section>
+
+    <section id="competences" class="section">
+      <img src="images/formes/spirale.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Skills</h2>
+      <div class="grille grille-competences">
+        <article class="carte">
+          <h3><i class="fa-solid fa-crown"></i> Leadership</h3>
+          <p>Team management, leadership, decision-making</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-diagram-project"></i> Project management</h3>
+          <p>International project coordination, grant applications, participant selection</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-lightbulb"></i> Entrepreneurship</h3>
+          <p>Social entrepreneurship, project development, innovation</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-chalkboard-user"></i> Education and facilitation</h3>
+          <p>Facilitation, non-formal education, mentoring, private tutoring (mathematics, French), curriculum design</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-magnifying-glass"></i> Research</h3>
+          <p>Literature research, critical analysis, methodology, statistics (MIASHS), psychology</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-laptop-code"></i> Digital</h3>
+          <p>Web development (HTML, CSS, JavaScript), programming, generative AI</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-palette"></i> Creativity</h3>
+          <p>Content creation, storytelling, visual design</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-coins"></i> Financial management</h3>
+          <p>Budgeting, fundraising, financial planning</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-earth-europe"></i> International relations</h3>
+          <p>Partnership development, intercultural mediation</p>
+        </article>
+        <article class="carte">
+          <h3><i class="fa-solid fa-comments"></i> Communication</h3>
+          <p>Public speaking, translation and interpreting, social media</p>
+        </article>
+      </div>
+
+      <h3>Tools</h3>
+      <ul class="etiquettes">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Excel</li>
+        <li>PowerPoint</li>
+        <li>Google Workspace</li>
+        <li>Notion</li>
+        <li>Figma</li>
+        <li>Canva</li>
+      </ul>
+
+      <h3>Languages</h3>
+      <ul class="langues">
+        <li><span>Ukrainian</span><span class="niveau">C2</span></li>
+        <li><span>English</span><span class="niveau">C1</span></li>
+        <li><span>French</span><span class="niveau">C1</span></li>
+        <li><span>Russian</span><span class="niveau">C1</span></li>
+        <li><span>German</span><span class="niveau">B1</span></li>
+        <li><span>Greek</span><span class="niveau">A1</span></li>
+        <li><span>Crimean Tatar</span><span class="niveau">A1</span></li>
+      </ul>
+    </section>
+
+    <section id="projets" class="section">
+      <img src="images/formes/croix.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Projects</h2>
+      <div class="grille">
+        <!-- головний проєкт на всю ширину сітки -->
+        <article class="carte carte-phare">
+          <div class="phare-entete">
+            <span class="badge badge-phare">Flagship project</span>
+            <span class="badge badge-bleu">Erasmus+ · Youth exchange</span>
+          </div>
+          <h3>RiseUp — from idea to action</h3>
+          <span class="date">1-11 July 2026 · Antwerp, Belgium</span>
+          <p class="phare-intro">
+            I wrote this project and we were awarded Erasmus+ funding of
+            <strong>over €40,000</strong>. I coordinate and facilitate it.
+          </p>
+
+          <div class="phare-colonnes">
+            <div>
+              <h4>The project</h4>
+              <ul>
+                <li>Young people aged 18 to 30 from <strong>5 countries</strong>: Belgium, France, Ukraine, Cyprus and Georgia, including young people with fewer opportunities.</li>
+                <li>Aim: to help young people facing uncertainty or unemployment turn their ideas into concrete action.</li>
+                <li>Topics: entrepreneurship, digital tools (Canva, storytelling), mental health and resilience, intercultural dialogue.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>My role</h4>
+              <ul>
+                <li>Writing the Erasmus+ application</li>
+                <li>Co-organising and coordinating the programme</li>
+                <li>Facilitating non-formal education workshops</li>
+                <li>Coordinating the Ukrainian national team</li>
+                <li>Member of the pitch competition jury</li>
+                <li>Follow-up workshop and “Business Bunker” business game in Ukraine (22 August 2026)</li>
+              </ul>
+            </div>
+          </div>
+          <p class="phare-ref">Project no. 2025-3-BE05-KA152-YOU-000375092</p>
+        </article>
+
+        <article class="carte carte-large">
+          <div class="phare-entete">
+            <span class="badge badge-phare">Author · Organiser</span>
+            <span class="badge badge-vert">Mental health</span>
+          </div>
+          <h3>“Breathe Out”</h3>
+          <span class="date">30-31 May 2026 · Kharkiv and its region, Ukraine · with NGO SLAY</span>
+          <p>
+            I wrote this project, we won a grant for it and I organised it. A regional,
+            volunteer-run event supporting the mental health of young people in Kharkiv and its
+            region: raising awareness of psychological well-being and creating spaces for
+            emotional support and exchange between young people.
+          </p>
+        </article>
+
+        <article class="carte carte-large">
+          <div class="phare-entete">
+            <span class="badge badge-phare">Initiator · Co-founder · Organiser</span>
+            <span class="badge badge-bleu">France – Ukraine</span>
+          </div>
+          <h3>“Impact Club”</h3>
+          <span class="date">21 October – 2 December 2026 · with the association Étoiles Unies</span>
+          <p>
+            An international youth project that I created and organised: weekly meetings in
+            English between young people from Ukraine and France.
+          </p>
+          <ul>
+            <li>English speaking clubs, thematic workshops and educational sessions</li>
+            <li>Topics: opportunities for young people, mental health and personal development, identity and cultural heritage, volunteering, the role of youth in society, intercultural dialogue</li>
+            <li>My role: designing the programme, recruiting participants, coordinating and facilitating the sessions</li>
+            <li>Fully volunteer-run and free for participants</li>
+          </ul>
+        </article>
+
+        <article class="carte carte-large carte-image">
+          <img src="images/sudoku.png" alt="Screenshot of the Sudoku game: grid, timer and mistakes counter" class="capture">
+          <div>
+          <div class="phare-entete">
+            <span class="badge badge-orange">Java</span>
+            <span class="badge badge-bleu">Swing</span>
+            <span class="badge badge-violet">Algorithms</span>
+          </div>
+          <h3>Sudoku</h3>
+          <p>A Sudoku game with a graphical interface, programmed in Java.</p>
+          <ul>
+            <li>Random generation of puzzles with a unique solution (backtracking algorithm)</li>
+            <li>3 difficulty levels: easy, medium, hard</li>
+            <li>Timer and mistakes counter (game over after 3 mistakes)</li>
+            <li>Conflicting cells highlighted in red</li>
+            <li>Automatic solving of the puzzle</li>
+            <li>Code organised in three parts: model, game logic, interface</li>
+          </ul>
+          </div>
+        </article>
+
+        <article class="carte">
+          <span class="badge">HTML · CSS · JavaScript</span>
+          <h3>My portfolio</h3>
+          <p>This website, built for the course “Introduction to Web Development”.</p>
+        </article>
+        <article class="carte">
+          <span class="badge">HTML · CSS</span>
+          <h3>Online CV</h3>
+          <p>Two-column page with language level bars and tables.</p>
+        </article>
+        <article class="carte">
+          <span class="badge">Psychology</span>
+          <h3>Psychological analysis of a work of art</h3>
+          <p>“Dante and Virgil in Hell” (Musée d'Orsay), using Freud's method.</p>
+        </article>
+        <article class="carte">
+          <span class="badge">Research</span>
+          <h3>The development of the nervous system in phylogenesis</h3>
+          <p>Illustrated research paper (invertebrates and vertebrates).</p>
+        </article>
+        <article class="carte">
+          <span class="badge">Presentation</span>
+          <h3>Movement as a resource for mental health</h3>
+          <p>Report and presentation made with Canva.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interets" class="section">
+      <img src="images/formes/soleil.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Interests</h2>
+      <div class="grille grille-interets">
+        <article class="carte interet">
+          <img src="images/formes/vague.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Linguistics and languages</h3>
+            <p>Learning languages and understanding how they work.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/soleil.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Slavic mythology and paganism</h3>
+            <p>Beliefs, rituals and legends of the ancient Slavs.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/fleur.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Cooking and baking</h3>
+            <p>Culinary experiments and new recipes.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/trefle.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Rollerblading</h3>
+            <p>Rollerblading and outdoor sports.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/etoile-pointue.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Theatre</h3>
+            <p>Self-expression and teamwork on stage.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/spirale.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Creative writing</h3>
+            <p>Personal texts and social media posts.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/croix.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Reading</h3>
+            <p>Contemporary literature, psychology and sociology.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/arc.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Architecture photography</h3>
+            <p>Buildings and details of the cities I visit.</p>
+          </div>
+        </article>
+        <article class="carte interet">
+          <img src="images/formes/planete.svg" alt="" aria-hidden="true">
+          <div>
+            <h3>Travel</h3>
+            <p>Discovering new cultures through international projects.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <img src="images/formes/monstre-orange.svg" alt="" class="deco deco-section" aria-hidden="true">
+      <h2>Let's work together!</h2>
+      <p>
+        Would you like to collaborate on a youth project, a training course or an
+        international exchange? Write to me!
+      </p>
+
+      <div class="contact-grille">
+        <ul class="liste-icones">
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:tkachenkoanasiia@gmail.com">tkachenkoanasiia@gmail.com</a></li>
+          <li><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com/_anasiia_" target="_blank">@_anasiia_</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> Île-de-France</li>
+        </ul>
+
+        <!-- форма нічого не надсилає js лише перевіряє поля -->
+        <form id="formulaire" class="formulaire" novalidate>
+          <label for="nom">Name</label>
+          <input type="text" id="nom" name="nom" placeholder="Your name">
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message"></textarea>
+
+          <button type="submit" class="bouton">Send</button>
+          <p id="formulaire-retour" class="retour" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <img src="images/formes/vague.svg" alt="" class="deco deco-pied" aria-hidden="true">
+    <p>© 2026 Anastasiia Tkachenko · Personal portfolio</p>
+    <a href="#accueil">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <!-- скрипт в кінці щоб сторінка вже встигла завантажитись -->
+  <script src="js/script.js"></script>
+</body>
+</html>
